@@ -198,7 +198,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
   color: var(--accent);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.76rem;
   letter-spacing: 0.02em;
 }
@@ -343,7 +343,7 @@ a:hover { text-decoration: underline; }
 .stat dt {
   margin-bottom: 4px;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -393,7 +393,7 @@ a:hover { text-decoration: underline; }
 .sys-title {
   margin-left: 8px;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.74rem;
 }
 
@@ -418,7 +418,7 @@ a:hover { text-decoration: underline; }
   gap: 9px;
   padding: 0 16px 16px;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
 }
 
@@ -498,7 +498,7 @@ a:hover { text-decoration: underline; }
 
 .trust-facts span {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -578,7 +578,7 @@ a:hover { text-decoration: underline; }
 .section-label {
   margin-bottom: 10px;
   color: var(--accent);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -703,7 +703,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid rgba(182, 242, 74, 0.3);
   border-radius: 999px;
   color: var(--dim);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.66rem;
   font-weight: 500;
   vertical-align: middle;
@@ -723,13 +723,13 @@ a:hover { text-decoration: underline; }
   padding: 1px 7px;
   background: var(--accent-soft);
   border-radius: 5px;
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.68rem;
 }
 
 .tl-date {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
   white-space: nowrap;
 }
@@ -796,7 +796,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--border);
   border-radius: 999px;
   color: var(--dim);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
   transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
@@ -955,7 +955,7 @@ a:hover { text-decoration: underline; }
 
 .lightbox-count {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.8rem;
 }
 
@@ -1009,7 +1009,7 @@ a:hover { text-decoration: underline; }
   gap: 8px;
   margin-bottom: 18px;
   color: var(--accent);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.74rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1036,7 +1036,7 @@ a:hover { text-decoration: underline; }
 .spotlight-tagline {
   margin-bottom: 18px;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.8rem;
 }
 
@@ -1071,7 +1071,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--border);
   border-radius: 999px;
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.76rem;
   transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
@@ -1090,7 +1090,7 @@ a:hover { text-decoration: underline; }
   padding-top: 18px;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
 }
 
@@ -1140,7 +1140,7 @@ a:hover { text-decoration: underline; }
   background: var(--accent-soft);
   border-radius: 6px;
   color: var(--accent);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.72rem;
 }
 
@@ -1250,7 +1250,7 @@ a:hover { text-decoration: underline; }
   gap: 8px;
   margin-bottom: 12px;
   color: var(--brand, var(--accent));
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.76rem;
   letter-spacing: 0.04em;
 }
@@ -1311,7 +1311,7 @@ a:hover { text-decoration: underline; }
 
 .edu-meta {
   color: var(--muted);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.76rem;
 }
 
@@ -1356,7 +1356,7 @@ a:hover { text-decoration: underline; }
   border-radius: 50%;
   background: linear-gradient(135deg, var(--a), var(--b));
   color: #0d1117;
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.01em;
@@ -1415,7 +1415,7 @@ a:hover { text-decoration: underline; }
   padding-top: 14px;
   border-top: 1px solid var(--border);
   color: #6f7f8d;
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -1649,7 +1649,7 @@ a:hover { text-decoration: underline; }
   align-items: center;
   gap: 9px;
   color: rgba(214, 220, 228, 0.7);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.74rem;
 }
 
@@ -1754,7 +1754,7 @@ a:hover { text-decoration: underline; }
   border-radius: 999px;
   backdrop-filter: blur(6px);
   color: var(--text);
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.78rem;
 }
 
@@ -1931,7 +1931,7 @@ a:hover { text-decoration: underline; }
   border-radius: 7px;
   background: var(--accent);
   color: #0d1117;
-  font-family: var(--mono);
+  font-family: inherit;
   font-size: 0.7rem;
   letter-spacing: 0.02em;
   white-space: nowrap;

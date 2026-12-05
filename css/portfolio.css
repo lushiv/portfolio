@@ -214,7 +214,7 @@ a:hover {
   font-size: 0.76rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-family: inherit;
 }
 
 .pulse {
@@ -380,7 +380,7 @@ a:hover {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .stat dd {
@@ -468,7 +468,7 @@ a:hover {
   margin-left: 8px;
   color: var(--ink-muted);
   font-size: 0.72rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .sys-frame {
@@ -495,7 +495,7 @@ a:hover {
   padding: 0 18px 18px;
   color: var(--ink-soft);
   font-size: 0.76rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .sys-caption-dot {
@@ -595,7 +595,7 @@ a:hover {
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .page-hero h1 {
@@ -683,7 +683,7 @@ a:hover {
   gap: 6px;
   margin: 0 0 32px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -795,7 +795,7 @@ a:hover {
 .article-body h2::before {
   content: "0" counter(article-part);
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
   letter-spacing: 0.08em;
 }
@@ -811,7 +811,7 @@ a:hover {
   padding-top: 16px;
   border-top: 1px solid var(--line);
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.7rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -841,7 +841,7 @@ a:hover {
 
 .article-related-link span:first-child {
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -867,7 +867,7 @@ a:hover {
 
 .brainwave-project-facts dt {
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.64rem;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -898,7 +898,7 @@ a:hover {
   width: 100%;
   padding: 9px 12px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.66rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -959,7 +959,7 @@ a:hover {
 
 .brainwave-image-card figcaption span {
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.62rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1031,7 +1031,7 @@ a:hover {
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .stat-panel ul,
@@ -1058,7 +1058,7 @@ a:hover {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .stat-panel span,
@@ -1111,7 +1111,7 @@ a:hover {
 .article-count {
   margin: 0 0 14px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1144,7 +1144,7 @@ a:hover {
   gap: 14px;
   margin-bottom: 12px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -1257,7 +1257,7 @@ a:hover {
 .current-research-kicker {
   margin-bottom: 12px;
   color: #386b3d;
-  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-family: inherit;
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.1em;
@@ -1343,7 +1343,7 @@ a:hover {
 
 .research-focus-grid article > span {
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
 }
 
@@ -1376,7 +1376,7 @@ a:hover {
   align-content: start;
   gap: 8px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1459,7 +1459,7 @@ a:hover {
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .page-tag {
@@ -1636,7 +1636,7 @@ a:hover {
   background: rgba(255,255,255,0.42);
   color: var(--ink);
   font-size: 0.76rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .compact-list {
@@ -1651,7 +1651,7 @@ a:hover {
   padding: 7px 10px;
   background: rgba(11,11,11,0.03);
   color: var(--ink);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
 }
 
@@ -1674,7 +1674,7 @@ a:hover {
   font-size: 0.76rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .section h2 {
@@ -2033,7 +2033,7 @@ a:hover {
 
 .photo-item figcaption span {
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.64rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2077,7 +2077,7 @@ a:hover {
   font-size: 0.76rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .facts-list li {
@@ -2154,7 +2154,7 @@ a:hover {
 .tl-date {
   color: var(--ink-muted);
   font-size: 0.76rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .tl-type {
@@ -2194,7 +2194,7 @@ a:hover {
   border: 1px solid var(--line);
   background: rgba(11,11,11,0.03);
   font-size: 0.72rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   color: var(--ink);
 }
 
@@ -2337,7 +2337,7 @@ a:hover {
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .spotlight-tag {
@@ -2359,7 +2359,7 @@ a:hover {
 .spotlight-tagline {
   margin-bottom: 16px;
   color: var(--ink-muted);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.74rem;
 }
 
@@ -2390,7 +2390,7 @@ a:hover {
   border-top: 1px solid var(--line);
   margin-bottom: 22px;
   color: var(--ink-soft);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.7rem;
 }
 
@@ -2464,7 +2464,7 @@ a:hover {
   gap: 6px;
   margin-top: 5px;
   color: var(--ink-muted);
-  font: 0.68rem ui-monospace, monospace;
+  font-size: 0.68rem;
 }
 
 .work-repo-year,
@@ -2540,7 +2540,7 @@ a:hover {
 
 .github-activity-total {
   margin: 0;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.9rem;
   font-weight: 600;
 }
@@ -3174,7 +3174,7 @@ a:hover {
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .social-date {
@@ -3203,7 +3203,7 @@ a:hover {
   font-size: 0.74rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .edu-list {
@@ -3230,7 +3230,7 @@ a:hover {
   margin-top: 5px;
   color: var(--ink-muted);
   font-size: 0.72rem;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .voice-columns {
@@ -3302,7 +3302,7 @@ a:hover {
   font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
 }
 
 .devotion-inner {
@@ -3413,7 +3413,7 @@ a:hover {
   border: 1px solid rgba(255,255,255,0.26);
   background: rgba(255,255,255,0.04);
   color: rgba(255,255,255,0.84);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
 }
 
@@ -3518,7 +3518,7 @@ a:hover {
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   color: var(--ink);
-  font-family: ui-monospace, monospace;
+  font-family: inherit;
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.05em;
@@ -3688,7 +3688,7 @@ a:hover {
 .story-proof-label {
   margin: 0 0 12px;
   color: var(--ink-muted);
-  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-family: inherit;
   font-size: 0.68rem;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -3762,7 +3762,7 @@ a:hover {
 
 .story-venture-brand span {
   color: var(--ink-muted);
-  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-family: inherit;
   font-size: 0.66rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -4000,3 +4000,96 @@ a:hover {
     gap: 10px;
   }
 }
+
+
+/* ---------- Plain, human pass (Dec 2026) ---------- */
+
+/* Hero photo in full colour, simple frame */
+.hero-photo img {
+  border: 1px solid var(--line-strong);
+  background: none;
+  filter: none;
+}
+
+.hero-photo figcaption {
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.8rem;
+}
+
+/* Company logos: one static, wrapping row instead of a marquee */
+.company-badges { overflow: visible; }
+.company-badges-track { width: 100%; animation: none; }
+.company-badge-set { width: 100%; flex-wrap: wrap; }
+.company-badge-set img { flex: 1 1 120px; }
+
+/* Text mark for certificates whose issuer logo isn't stored locally */
+.cred-item .cred-mark {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(11, 11, 11, 0.02);
+  color: var(--ink-soft);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.cred-item strong a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 3px;
+}
+
+.cred-item strong a:hover { text-decoration-color: currentColor; }
+
+/* Contact: quiet support line */
+.contact-support {
+  margin-top: 28px;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.contact-support a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Real colour for bench and workspace photos */
+.lab-item img { filter: none; }
+
+/* Fill gaps in the photo grid */
+.lab-grid { grid-auto-flow: dense; }
+
+/* Six stack groups: 3 + 3 on desktop, no orphans */
+.stack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media (max-width: 980px) {
+  .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .stack-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Readable badge on the light theme (was a dark-theme colour) */
+.tl-badge {
+  background: rgba(11, 11, 11, 0.04);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+/* Headline: avoid a single word alone on the last line */
+.hero h1 { text-wrap: balance; }
+
+/* Contrast fixes: colours left over from the old dark theme */
+.spotlight-facts strong { color: var(--ink); }
+.social-link { color: var(--ink); }
+.social-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cred-item .cred-mark { margin: 0; font-size: 1.2rem; color: var(--ink-soft); }
